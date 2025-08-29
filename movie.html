@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details - Rate This Movie</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="https://kit.fontawesome.com/29a819c66f.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- Movie Theater Background -->
+  <div class="theater-background"></div>
+  
+  <div class="post__search">
+    <a href="./index.html">
+      <button class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back to Movies
+      </button>
+    </a>
+    <div class="post__search--container">
+      <label class="post__search--label">
+        <i class="fas fa-search"></i> Search by IMDb ID
+      </label>
+      <input type="text" placeholder="e.g. tt3896198, tt0111161, tt0068646" onkeyup="onSearchChange(event)">
+      <small style="color: var(--text-color); margin-top: 5px; opacity: 0.8;">
+        Enter an IMDb ID (like tt3896198) to load movie details directly
+      </small>
+    </div>
+  </div>
+  
+  <div class="movie-details" id="movie-details">
+    <div class="loading">
+      <i class="fas fa-spinner fa-spin"></i> Loading movie details from OMDb...
+    </div>
+  </div>
+  
+</body>
+<script src="movie.js"></script>
+
+</html>
